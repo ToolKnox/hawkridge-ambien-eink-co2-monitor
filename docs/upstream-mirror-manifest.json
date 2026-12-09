@@ -1,0 +1,366 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/mcer12/Ambien-ESP32",
+ "commit": "0a9686ca28aea98bbedb8016f6d9dad80c30d39b",
+ "tree": "d49d54bf53866a822cbf23ee7724bc56515e4d45",
+ "commit_date": "2026-10-29T09:33:56Z",
+ "files": [
+  {
+   "path": ".gitignore",
+   "bytes": 120,
+   "git_blob_sha": "31d98f6943ff4cb5aa813ce97ff9c0c579047fce",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c9458dc9caf55af7e6601073535e7adf299e95640be11836cc9bb863faa2ecda"
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 18187,
+   "git_blob_sha": "688eb0948bc86286a35e3bd2617d4c3cd2fae4b7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "78e8d9b3782067c555eaee4ca57850fdf44daabeeae78fd57e060cd362cb60ae"
+  },
+  {
+   "path": "CLAUDE.md",
+   "bytes": 372,
+   "git_blob_sha": "fe25ca066bed4835c2ead2f517bcd1581ccea6d2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "17194def7f6e18d7ea2991a742e6ac3c0d87b6aacf3e4b880fba1529453596e9"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 35149,
+   "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3912,
+   "git_blob_sha": "c0dd3cb2deb04fa97341eb519c7e9235ebccfef1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "baed450a8e28cd0f97d92c3ec00b0525f51cd58a57afbdefb7926b6e35993a02"
+  },
+  {
+   "path": "enclosure/co2_bottom.3mf",
+   "bytes": 146554,
+   "git_blob_sha": "3234f75ec884a676b2fd9e332071c8ed2a59fff7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5c36f189c193fdb4deafa9f618e4806ab9264cae365758a5f13833104cf52e98"
+  },
+  {
+   "path": "enclosure/co2_holder.3mf",
+   "bytes": 64494,
+   "git_blob_sha": "8d039ef9ac1d8e11cf139a142a1bde4409e14c54",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8899a449e278030aee58cfe35a643a641c0eefae68bbb290a3caadb861813dac"
+  },
+  {
+   "path": "enclosure/co2_top.3mf",
+   "bytes": 39823,
+   "git_blob_sha": "a8afa45bade00e7a2dd77a7dd64b8aba88198771",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "59e8109f4804abf2a110ca36fce8a3c9daacfa2485ded968028e834f53a0a99e"
+  },
+  {
+   "path": "images/image.jpg",
+   "bytes": 497925,
+   "git_blob_sha": "827d34046b1150a27c8b2b3b6ac036b88ee077d2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6c77c7633320c2e6325e25334a846f9fbd8f7da1eee72044f0b7d8d27d564915"
+  },
+  {
+   "path": "images/image2.jpg",
+   "bytes": 196746,
+   "git_blob_sha": "7e95cf33bb09ddd19a9e060c7882be19cc965a51",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0468749efca4a08f3e09e42caf24fc7d7cf0ea4c5b59f9ffd5f86e24c70e96ef"
+  },
+  {
+   "path": "images/portal_dark.png",
+   "bytes": 15614,
+   "git_blob_sha": "c39a6d7aeb01852033994ed0839fa7563aaaf066",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2a5e7d681d7966e7a4674063dff599a19765910f80b8640a94196d459951be01"
+  },
+  {
+   "path": "images/portal_light.png",
+   "bytes": 16018,
+   "git_blob_sha": "79077bc7952893eeaaa8b1fbdc3b1b7b6b6e2630",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1dbcb34c801b6e8cdb1be476e59a58c8c34f074bd22d3affbdd15de6f34144b6"
+  },
+  {
+   "path": "images/screen_ap.png",
+   "bytes": 4978,
+   "git_blob_sha": "8fef391ce26d14ad1e6025019fbb085ca87a97ce",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a0ed90054f782b023b2c7559f880964ac96345326d488cc77fb540d12f477bf1"
+  },
+  {
+   "path": "images/screen_no_co2.png",
+   "bytes": 4322,
+   "git_blob_sha": "2174013fb4d24771ae9484f496581e72c3fe1956",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90ab76f669953277731f843e4512e0186a964eed5d7ae99b01a03e3d86c9bebe"
+  },
+  {
+   "path": "images/screen_sensors.png",
+   "bytes": 4410,
+   "git_blob_sha": "b75375dccf94348dd2749c13c8097cb7c686f1ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9adb7a2ed649522331690bef4bc315da47ef771af84ac607a39a0da59c9d9784"
+  },
+  {
+   "path": "lib/AmbienMqtt/src/AmbienMqtt.cpp",
+   "bytes": 2373,
+   "git_blob_sha": "dc0fede93e2f103adae5fb9d4b7542a768d3bd28",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "84703b2de92452f839ad9760fcff51c56e4829d420e09bf83d1cf528690710cd"
+  },
+  {
+   "path": "lib/AmbienMqtt/src/AmbienMqtt.h",
+   "bytes": 1110,
+   "git_blob_sha": "b3ad1376f7d79c438b74b0afe2cec7fc22a086ea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "301025496a0fe3af8c5481f290737578ef3e28feeadc6af8555423715dd7009e"
+  },
+  {
+   "path": "pcb/Ambien_1.0_BOM.csv",
+   "bytes": 8472,
+   "git_blob_sha": "4bf5c345a4fe313a502df2dd522635ed8cdb23c6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "edd450021b3c7a02c25632e9858a8a8c22afc9bd022a49b9e6d4a8a1d0f19f69"
+  },
+  {
+   "path": "pcb/Ambien_1.0_PCB.json",
+   "bytes": 1180977,
+   "git_blob_sha": "84a68f499ed1d9dac88c9db9496a87f0d85bff9e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "911633cd5f4f5bfb06a5836a08484a860ec65661989b61e3a008f3a63e0d50bd"
+  },
+  {
+   "path": "pcb/Ambien_1.0_SCH.json",
+   "bytes": 178299,
+   "git_blob_sha": "3051753f022cdcb5b74e703f70da46d58d07f005",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1640af3ab8b8adc931a8962499a83a3da381e54e92faa9ac8bc1c902851b7678"
+  },
+  {
+   "path": "pcb/Ambien_1.0_gerber.zip",
+   "bytes": 193892,
+   "git_blob_sha": "5474238ad41ebd31f8427d8e57416b36e83aed0c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bf01608c74755d685a5a61b88575324c5e712e9b78fcabfdc772db608038f841"
+  },
+  {
+   "path": "pcb/Ambien_1.0_pickandplace.csv",
+   "bytes": 13884,
+   "git_blob_sha": "cfe1d1872772a6e2ded8eb4d90d2e18acacfce43",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "835770eaa0c5b04ebee4ba466f84874d7f3e8b43005b02a6c11e64ca61d02e15"
+  },
+  {
+   "path": "platformio.ini",
+   "bytes": 631,
+   "git_blob_sha": "ebb4125025339451a97689a41ca3fbca2b768f22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fa2cbbdfc95de670ca064d35692daf525d270a322877b90893c3d01e93562e4b"
+  },
+  {
+   "path": "src/diagnostics.cpp",
+   "bytes": 12115,
+   "git_blob_sha": "cf744a034f1220dde4b52d2a89db47da1bbf4ccd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d80847caedaad3d584912a053530678da0040263309e6b1ddfe83479364b564e"
+  },
+  {
+   "path": "src/diagnostics.h",
+   "bytes": 200,
+   "git_blob_sha": "cce9d12cfc4d583216b4172a5ced5b6082a87f8e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "68421e3727376e264eefd520f1c4717b9f8cb74aead6bcba70d410ab9574e325"
+  },
+  {
+   "path": "src/eink_fns.cpp",
+   "bytes": 18200,
+   "git_blob_sha": "c3b2823ef4e7cd88ceeb3f35b28da2bbf593bfe5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "44b6817421d4d82f43a713d6b1fe985e630077db04a231a4c5667406a3441c4b"
+  },
+  {
+   "path": "src/eink_fns.h",
+   "bytes": 1170,
+   "git_blob_sha": "b3fbfbc25b41c78b2d413d62232096bb2069f313",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f82167d7f0784aa8ddf1102400ddab37e9a07b2628d2ced1dfb3569fbdde6fba"
+  },
+  {
+   "path": "src/main.cpp",
+   "bytes": 19347,
+   "git_blob_sha": "0539ab93b944e2dba92aa9a4185bbff60c9093f1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c1ab081e603cefdd436a0c1ccaaf6c3755f1583079aa07b3e879403e97974144"
+  },
+  {
+   "path": "src/mqtt_fns.cpp",
+   "bytes": 3520,
+   "git_blob_sha": "90bbd76717c7ae9e065c04bf489b2dd2b81c326f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "005f6a772e7efcc6bcfead44e444f43211904c482e83e29fa01ecf33093a8f76"
+  },
+  {
+   "path": "src/mqtt_fns.h",
+   "bytes": 291,
+   "git_blob_sha": "3c1a6d0623d74e23b741417ced1bcfcd1161fb7f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "44cd3b50e17a1b63fac18bbacd840b04843720fe939e5e8d9ccefbe3e16b9862"
+  },
+  {
+   "path": "src/scd4x_fns.cpp",
+   "bytes": 2524,
+   "git_blob_sha": "8abb872811e4149c7cf46bd8114da513143a8ce1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7ee33be2a1720ccd7461a3070d374d935ee47cacce0f527133744caf25d34732"
+  },
+  {
+   "path": "src/scd4x_fns.h",
+   "bytes": 1049,
+   "git_blob_sha": "e93e792bdd8610d1811769907e28b50275720cd0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e947f10c7c0e284c07eedd0bceebaba1d3fc1dd6bcae8f65918090ba5161a9b4"
+  },
+  {
+   "path": "src/sht30_fns.cpp",
+   "bytes": 1062,
+   "git_blob_sha": "20dcf5078e7e146eed70dab8fa43d4f6b2b90191",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "00b62ebcb7f4e5ea9f580004ca17785a643999fadcd90630a2a14458bef17332"
+  },
+  {
+   "path": "src/sht30_fns.h",
+   "bytes": 232,
+   "git_blob_sha": "a7697a65848b12f54bf9fa5ac685614628a78c75",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f7d5510eed24d6cf7752c0af45caec3dcd1e5a3601932d1dbe1b098fd4956da5"
+  },
+  {
+   "path": "src/utils.cpp",
+   "bytes": 3226,
+   "git_blob_sha": "7bbc396226bc5f7ff9d01f105cfbf6a11b3d7937",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "951430fe93a2ba19f74603ac1c282390f1dc380d016c67f63dc10b8476f9acad"
+  },
+  {
+   "path": "src/utils.h",
+   "bytes": 1226,
+   "git_blob_sha": "99702c3837884c113f586c86d3665e0b3c7fdbe0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0ae27a0c44113b49bcca9828ef2d96a7cfc6039780698fd32388ae1a170bc576"
+  },
+  {
+   "path": "src/web_fonts.h",
+   "bytes": 71757,
+   "git_blob_sha": "043385edeedc706dabf2081b8862573e81a03758",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "86a0ad9df38c12b4b07019eea1884464c34eed480bfaa7a0cba9144d7d89274e"
+  },
+  {
+   "path": "src/web_portal.cpp",
+   "bytes": 24022,
+   "git_blob_sha": "819851949d76b1651fb231351f34317a103d2ba9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d73c1e83dd6b48d5144f9526f75ff4c5c7c2232cd714830f7f5dbf00b63a11a8"
+  },
+  {
+   "path": "src/web_portal.h",
+   "bytes": 845,
+   "git_blob_sha": "d9ce947bdee7117760deca28dfc97e2b3ba5c340",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c2462cc9a33040817f4fa92a1dee679ee21bbc5d77f203ce0aaf67ba04ef7e68"
+  },
+  {
+   "path": "src/wifi_manager.cpp",
+   "bytes": 2473,
+   "git_blob_sha": "b2a7e439aac155b4a57d851c1c869e8509a07b51",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "39087682a57e1f8e471f271107060e896ff89712e5265827007cbd6529b037c4"
+  },
+  {
+   "path": "src/wifi_manager.h",
+   "bytes": 402,
+   "git_blob_sha": "43fdf31aba8c807b3dcdb7e285cb6caae1f98a4b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0b6a91dc05b4fbbcebd622e51faedbf78e354fe915c1e6e44962f8bdb6e6db44"
+  },
+  {
+   "path": "test/test_mqtt_payloads/test_main.cpp",
+   "bytes": 4643,
+   "git_blob_sha": "e51ce1af78f0ab79dfebd5814f6509aea07410eb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d63fcc3867c84d0409198fb04b4616a37deaed69f8b32fda00fe5213d12b69cf"
+  },
+  {
+   "path": "tools/make_webfonts.py",
+   "bytes": 7104,
+   "git_blob_sha": "3d6021818d48875c08415e702694f8affe29b31a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "79b21021a57d20a850c4263609b5d718330f33c168ac8cb835f16769e7b4563a"
+  },
+  {
+   "path": "tools/render_portal.py",
+   "bytes": 5171,
+   "git_blob_sha": "ff8e89cbf11a71a1203c1bb15c3de657f6f7e1a6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4d0b85805bea85ff47484cf69fcb4fa4dfd39142c8a3564b7c9812fd37f34f64"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [],
+ "excluded_reason": null
+}
